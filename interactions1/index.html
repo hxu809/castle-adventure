@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Figma Design - Interactive Pages</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Jacquard+12&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Page 1 -->
+    <div id="pg1" class="page active" data-name="pg1">
+        <div class="house-fly-lg1">
+            <img src="https://www.figma.com/api/mcp/asset/f10c6bb7-2adf-46b3-89d8-f30ebe0dc674" alt="House Fly Large">
+        </div>
+        <a href="#pg2" class="page-text" onclick="navigateToPage('pg2')">text test</a>
+    </div>
+
+    <!-- Page 2 -->
+    <div id="pg2" class="page" data-name="pg2">
+        <a href="#pg3" class="page-text" onclick="navigateToPage('pg3')">text test</a>
+    </div>
+
+    <!-- Page 3 -->
+    <div id="pg3" class="page" data-name="pg3">
+        <div class="house-fly-sm1">
+            <img src="https://www.figma.com/api/mcp/asset/711c209a-9297-44a9-8496-2c4f5d9a2dd5" alt="House Fly Small">
+        </div>
+        <a href="#pg1" class="page-text" onclick="navigateToPage('pg1')">text test</a>
+        <div class="drawing1">
+            <img src="https://www.figma.com/api/mcp/asset/0ea87c61-5600-4a36-944a-9bd67a1ea6d6" alt="Drawing">
+        </div>
+    </div>
+
+    <!-- Navigation Controls -->
+    <div class="nav-controls">
+        <button onclick="navigateToPage('pg1')" class="nav-btn" data-page="pg1">Page 1</button>
+        <button onclick="navigateToPage('pg2')" class="nav-btn" data-page="pg2">Page 2</button>
+        <button onclick="navigateToPage('pg3')" class="nav-btn" data-page="pg3">Page 3</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
